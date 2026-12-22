@@ -12,4 +12,7 @@ Clone o repositório, entre em `sistema-contatos/`, execute `npm install` e `npm
 
 Estrutura: `src/components/ContactForm.jsx`, `src/components/ContactList.jsx`, `src/store/` e `src/styles/`. O estado atual não tem persistência confirmada. Use dados fictícios.
 
-Projeto de estudo. A execução ainda não foi validada nesta revisão.
+Projeto de estudo.
+
+## Revisão local — 22/12/2026
+Instalação limpa com lockfile sincronizado, lint, build e adição/remoção de contatos em Chromium passaram.
